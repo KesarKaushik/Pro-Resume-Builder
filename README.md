@@ -1,4 +1,5 @@
 # Pro-Resume-Builder
+<<<<<<< HEAD
 
 A professional, modular Desktop Application for building resumes and cover letters, built entirely in Python using Tkinter.
 
@@ -96,3 +97,6 @@ Pro-Resume-Builder/
 - **FPDF** (PDF generation)
 - **Pillow (PIL)** (Image processing)
 
+=======
+An easy-to-use Resume Builder built with Python to help users create professional resumes quickly.
+>>>>>>> 911191f703f89041f33a08a8509f7666d19f4567
