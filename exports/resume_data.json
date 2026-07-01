@@ -1,0 +1,60 @@
+{
+    "resume": {
+        "personal": {
+            "first_name": "",
+            "last_name": "",
+            "email": "",
+            "phone": "",
+            "location": "",
+            "linkedin": "",
+            "photo_path": ""
+        },
+        "education": [
+            {
+                "degree": "",
+                "institution": "",
+                "start_date": "",
+                "end_date": "",
+                "grade": ""
+            }
+        ],
+        "experience": [
+            {
+                "job_title": "",
+                "company": "",
+                "start_date": "",
+                "end_date": "",
+                "description": ""
+            }
+        ],
+        "projects": [
+            {
+                "title": "",
+                "link": "",
+                "description": ""
+            }
+        ],
+        "skills": {
+            "Frameworks & Libraries": [
+                "bgvfc"
+            ],
+            "Soft Skills": [
+                "comm"
+            ]
+        },
+        "cover_letter": {
+            "date": "",
+            "hiring_manager": "",
+            "company_name": "",
+            "company_address": "",
+            "body": ""
+        }
+    },
+    "config": {
+        "theme": "dark",
+        "font": "Garamond",
+        "color": "#000080",
+        "template": "Modern",
+        "watermark": true
+    }
+}
